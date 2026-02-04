@@ -1,0 +1,95 @@
+[2026-02-02T14:29:43.015+0000] {processor.py:161} INFO - Started process (PID=55) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:29:43.017+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:29:43.021+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.020+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:29:43.073+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:29:43.371+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.370+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:generated_sql_create_tables
+[2026-02-02T14:29:43.390+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.389+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:generated_sql_create_tables
+[2026-02-02T14:29:43.403+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.403+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:generated_sql_create_tables
+[2026-02-02T14:29:43.405+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.404+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:29:43.427+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.427+0000] {dag.py:3118} INFO - Creating ORM DAG for generated_sql_create_tables
+[2026-02-02T14:29:43.450+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:29:43.450+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:29:43.508+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.504 seconds
+[2026-02-02T14:30:13.989+0000] {processor.py:161} INFO - Started process (PID=64) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:13.992+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:30:13.997+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:13.996+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:14.034+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:14.101+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:14.100+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:30:14.172+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:14.172+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:30:14.234+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.260 seconds
+[2026-02-02T14:30:44.755+0000] {processor.py:161} INFO - Started process (PID=73) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:44.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:30:44.760+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:44.759+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:44.795+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:30:44.841+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:44.841+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:30:44.874+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:30:44.874+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:30:44.903+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.158 seconds
+[2026-02-02T14:31:15.588+0000] {processor.py:161} INFO - Started process (PID=86) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:15.591+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:31:15.596+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:15.595+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:15.635+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:15.690+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:15.689+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:31:15.741+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:15.740+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:31:15.772+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.199 seconds
+[2026-02-02T14:31:46.437+0000] {processor.py:161} INFO - Started process (PID=95) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:46.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:31:46.458+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:46.456+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:46.581+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:31:46.640+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:46.640+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:31:46.701+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:31:46.700+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:31:46.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.340 seconds
+[2026-02-02T14:32:17.318+0000] {processor.py:161} INFO - Started process (PID=104) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:17.319+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:32:17.322+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:17.321+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:17.351+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:17.387+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:17.387+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:32:17.417+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:17.416+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:32:17.442+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.133 seconds
+[2026-02-02T14:32:48.087+0000] {processor.py:161} INFO - Started process (PID=119) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:48.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:32:48.092+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:48.092+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:48.122+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:32:48.161+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:48.161+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:32:48.197+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:32:48.197+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:32:48.230+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.152 seconds
+[2026-02-02T14:33:18.949+0000] {processor.py:161} INFO - Started process (PID=128) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:18.951+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:33:18.956+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:18.955+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:19.012+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:19.052+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:19.052+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:33:19.084+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:19.084+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:33:19.110+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.176 seconds
+[2026-02-02T14:33:49.697+0000] {processor.py:161} INFO - Started process (PID=137) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:49.699+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:33:49.702+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:49.702+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:49.737+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:33:49.778+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:49.777+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:33:49.814+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:33:49.814+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:33:49.840+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.153 seconds
+[2026-02-02T14:34:20.528+0000] {processor.py:161} INFO - Started process (PID=147) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:20.531+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:34:20.536+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:20.535+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:20.600+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:20.686+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:20.685+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:34:20.748+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:20.748+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:34:20.799+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.298 seconds
+[2026-02-02T14:34:51.552+0000] {processor.py:161} INFO - Started process (PID=156) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:51.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:34:51.558+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:51.558+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:51.607+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:34:51.651+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:51.651+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:34:51.682+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:34:51.682+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:34:51.711+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.172 seconds
+[2026-02-02T14:35:22.427+0000] {processor.py:161} INFO - Started process (PID=165) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:22.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:35:22.432+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:22.431+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:22.458+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:22.496+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:22.495+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:35:22.534+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:22.533+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:35:22.557+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.141 seconds
+[2026-02-02T14:35:53.277+0000] {processor.py:161} INFO - Started process (PID=174) to work on /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:53.279+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_create_tables.py for tasks to queue
+[2026-02-02T14:35:53.283+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:53.283+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:53.310+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_create_tables' retrieved from /opt/airflow/dags/generated_sql_create_tables.py
+[2026-02-02T14:35:53.348+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:53.347+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-02T14:35:53.379+0000] {logging_mixin.py:188} INFO - [2026-02-02T14:35:53.379+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_create_tables to 2026-02-02 00:00:00+00:00, run_after=2026-02-03 00:00:00+00:00
+[2026-02-02T14:35:53.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_create_tables.py took 0.138 seconds

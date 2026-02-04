@@ -1,0 +1,70 @@
+[2026-01-24T13:47:47.353+0000] {processor.py:161} INFO - Started process (PID=65) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:47:47.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:47:47.360+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:47:47.359+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:47:47.422+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:47:48.092+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:47:48.091+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:47:48.119+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:47:48.119+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:47:48.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.824 seconds
+[2026-01-24T13:48:18.585+0000] {processor.py:161} INFO - Started process (PID=74) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:18.587+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:48:18.590+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:18.590+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:18.621+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:18.674+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:18.674+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:48:18.701+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:18.701+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:48:18.741+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.162 seconds
+[2026-01-24T13:48:49.362+0000] {processor.py:161} INFO - Started process (PID=83) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:49.364+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:48:49.367+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:49.366+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:49.396+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:48:49.437+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:49.437+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:48:49.471+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:48:49.471+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:48:49.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.168 seconds
+[2026-01-24T13:49:20.184+0000] {processor.py:161} INFO - Started process (PID=92) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:20.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:49:20.190+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:20.189+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:20.222+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:20.272+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:20.272+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:49:20.293+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:20.291+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:49:20.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.152 seconds
+[2026-01-24T13:49:50.976+0000] {processor.py:161} INFO - Started process (PID=101) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:50.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:49:50.981+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:50.981+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:51.021+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:49:51.078+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:51.078+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:49:51.101+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:49:51.100+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:49:51.133+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.167 seconds
+[2026-01-24T13:50:21.854+0000] {processor.py:161} INFO - Started process (PID=110) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:21.855+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:50:21.860+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:21.859+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:21.893+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:21.952+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:21.951+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:50:21.975+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:21.974+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:50:22.007+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.168 seconds
+[2026-01-24T13:50:52.550+0000] {processor.py:161} INFO - Started process (PID=119) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:52.552+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:50:52.555+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:52.555+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:52.582+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:50:52.629+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:52.629+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:50:52.650+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:50:52.650+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:50:52.681+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.140 seconds
+[2026-01-24T13:51:23.268+0000] {processor.py:161} INFO - Started process (PID=128) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:23.270+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:51:23.274+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:23.273+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:23.311+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:23.369+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:23.368+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:51:23.391+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:23.390+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:51:23.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.222 seconds
+[2026-01-24T13:51:54.065+0000] {processor.py:161} INFO - Started process (PID=137) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:54.066+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:51:54.069+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:54.068+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:54.099+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:51:54.153+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:54.153+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:51:54.180+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:51:54.179+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:51:54.238+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.184 seconds
+[2026-01-24T13:52:24.901+0000] {processor.py:161} INFO - Started process (PID=146) to work on /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:52:24.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_do_something.py for tasks to queue
+[2026-01-24T13:52:24.914+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:52:24.913+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:52:24.962+0000] {processor.py:840} INFO - DAG(s) 'generated_py_do_something' retrieved from /opt/airflow/dags/generated_py_do_something.py
+[2026-01-24T13:52:25.014+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:52:25.014+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-24T13:52:25.035+0000] {logging_mixin.py:188} INFO - [2026-01-24T13:52:25.034+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_py_do_something to None, run_after=None
+[2026-01-24T13:52:25.065+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_do_something.py took 0.186 seconds

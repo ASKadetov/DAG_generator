@@ -1,0 +1,27 @@
+[2026-01-19T14:28:52.705+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-19T14:28:52.742+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: main.run_pyspark_task manual__2026-01-19T14:28:51.118647+00:00 [queued]>
+[2026-01-19T14:28:52.754+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: main.run_pyspark_task manual__2026-01-19T14:28:51.118647+00:00 [queued]>
+[2026-01-19T14:28:52.755+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-19T14:28:52.777+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_pyspark_task> on 2026-01-19 14:28:51.118647+00:00
+[2026-01-19T14:28:52.791+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'main', 'run_pyspark_task', 'manual__2026-01-19T14:28:51.118647+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/main.py', '--cfg-path', '/tmp/tmpou2zx2uk']
+[2026-01-19T14:28:52.789+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=2394) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-01-19T14:28:52.793+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask run_pyspark_task
+[2026-01-19T14:28:52.793+0000] {standard_task_runner.py:63} INFO - Started process 2395 to run task
+[2026-01-19T14:28:52.970+0000] {task_command.py:426} INFO - Running <TaskInstance: main.run_pyspark_task manual__2026-01-19T14:28:51.118647+00:00 [running]> on host 76a49b2ac437
+[2026-01-19T14:28:53.241+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='main' AIRFLOW_CTX_TASK_ID='run_pyspark_task' AIRFLOW_CTX_EXECUTION_DATE='2026-01-19T14:28:51.118647+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-19T14:28:51.118647+00:00'
+[2026-01-19T14:28:53.247+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-19T14:29:06.301+0000] {logging_mixin.py:188} INFO - +-------+---+
+|   name| id|
++-------+---+
+|  Alice|  1|
+|    Bob|  2|
+|Charlie|  3|
++-------+---+
+[2026-01-19T14:29:07.244+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-01-19T14:29:07.247+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-19T14:29:07.262+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=main, task_id=run_pyspark_task, run_id=manual__2026-01-19T14:28:51.118647+00:00, execution_date=20260119T142851, start_date=20260119T142852, end_date=20260119T142907
+[2026-01-19T14:29:07.310+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-01-19T14:29:07.330+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-19T14:29:07.333+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,26 @@
+[2026-02-04T13:41:19.755+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-02-04T13:41:19.790+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: generated_sql_fill_and_update_tables.sql_2 manual__2026-02-04T13:41:14.199205+00:00 [queued]>
+[2026-02-04T13:41:19.803+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: generated_sql_fill_and_update_tables.sql_2 manual__2026-02-04T13:41:14.199205+00:00 [queued]>
+[2026-02-04T13:41:19.804+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-02-04T13:41:19.826+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): sql_2> on 2026-02-04 13:41:14.199205+00:00
+[2026-02-04T13:41:19.834+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=1388) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-02-04T13:41:19.836+0000] {standard_task_runner.py:63} INFO - Started process 1389 to run task
+[2026-02-04T13:41:19.836+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'generated_sql_fill_and_update_tables', 'sql_2', 'manual__2026-02-04T13:41:14.199205+00:00', '--job-id', '79', '--raw', '--subdir', 'DAGS_FOLDER/generated_sql_fill_and_update_tables.py', '--cfg-path', '/tmp/tmp66nka2lb']
+[2026-02-04T13:41:19.838+0000] {standard_task_runner.py:91} INFO - Job 79: Subtask sql_2
+[2026-02-04T13:41:19.924+0000] {task_command.py:426} INFO - Running <TaskInstance: generated_sql_fill_and_update_tables.sql_2 manual__2026-02-04T13:41:14.199205+00:00 [running]> on host 20fb70e08201
+[2026-02-04T13:41:20.076+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='generated_sql_fill_and_update_tables' AIRFLOW_CTX_TASK_ID='sql_2' AIRFLOW_CTX_EXECUTION_DATE='2026-02-04T13:41:14.199205+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-02-04T13:41:14.199205+00:00'
+[2026-02-04T13:41:20.079+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-02-04T13:41:20.117+0000] {base.py:84} INFO - Using connection ID 'pg' for task execution.
+[2026-02-04T13:41:20.124+0000] {sql.py:487} INFO - Running statement: INSERT INTO sales (user_id, product_id, quantity, purchase_timestamp) VALUES
+    (1, 1, 1, now()),
+    (2, 2, 2, now()),
+    (3, 3, 3, now());, parameters: None
+[2026-02-04T13:41:20.127+0000] {sql.py:496} INFO - Rows affected: 3
+[2026-02-04T13:41:20.130+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-02-04T13:41:20.132+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-02-04T13:41:20.145+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=generated_sql_fill_and_update_tables, task_id=sql_2, run_id=manual__2026-02-04T13:41:14.199205+00:00, execution_date=20260204T134114, start_date=20260204T134119, end_date=20260204T134120
+[2026-02-04T13:41:20.213+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-02-04T13:41:20.248+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-04T13:41:20.254+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

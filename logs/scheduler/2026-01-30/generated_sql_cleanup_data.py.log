@@ -1,0 +1,28 @@
+[2026-01-30T14:46:48.875+0000] {processor.py:161} INFO - Started process (PID=59) to work on /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T14:46:48.878+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_cleanup_data.py for tasks to queue
+[2026-01-30T14:46:48.884+0000] {logging_mixin.py:188} INFO - [2026-01-30T14:46:48.883+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T14:46:48.955+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_cleanup_data' retrieved from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T14:46:49.269+0000] {logging_mixin.py:188} INFO - [2026-01-30T14:46:49.268+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-30T14:46:49.320+0000] {logging_mixin.py:188} INFO - [2026-01-30T14:46:49.320+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_cleanup_data to 2026-01-29 00:00:00+00:00, run_after=2026-01-30 00:00:00+00:00
+[2026-01-30T14:46:49.387+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_cleanup_data.py took 0.526 seconds
+[2026-01-30T15:04:46.437+0000] {processor.py:161} INFO - Started process (PID=68) to work on /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:04:46.445+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_cleanup_data.py for tasks to queue
+[2026-01-30T15:04:46.456+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:04:46.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:04:46.679+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_cleanup_data' retrieved from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:04:47.899+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:04:47.897+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-30T15:04:47.991+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:04:47.990+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_cleanup_data to 2026-01-29 00:00:00+00:00, run_after=2026-01-30 00:00:00+00:00
+[2026-01-30T15:04:48.082+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_cleanup_data.py took 1.667 seconds
+[2026-01-30T15:05:18.469+0000] {processor.py:161} INFO - Started process (PID=76) to work on /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:18.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_cleanup_data.py for tasks to queue
+[2026-01-30T15:05:18.478+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:18.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:18.533+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_cleanup_data' retrieved from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:18.634+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:18.633+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-30T15:05:18.715+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:18.714+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_cleanup_data to 2026-01-29 00:00:00+00:00, run_after=2026-01-30 00:00:00+00:00
+[2026-01-30T15:05:18.793+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_cleanup_data.py took 0.345 seconds
+[2026-01-30T15:05:49.398+0000] {processor.py:161} INFO - Started process (PID=85) to work on /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:49.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_cleanup_data.py for tasks to queue
+[2026-01-30T15:05:49.404+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:49.403+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:49.445+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_cleanup_data' retrieved from /opt/airflow/dags/generated_sql_cleanup_data.py
+[2026-01-30T15:05:49.485+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:49.484+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-01-30T15:05:49.516+0000] {logging_mixin.py:188} INFO - [2026-01-30T15:05:49.516+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_cleanup_data to 2026-01-29 00:00:00+00:00, run_after=2026-01-30 00:00:00+00:00
+[2026-01-30T15:05:49.550+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_cleanup_data.py took 0.166 seconds

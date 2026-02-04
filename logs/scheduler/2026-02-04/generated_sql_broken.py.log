@@ -1,0 +1,81 @@
+[2026-02-04T13:44:36.686+0000] {processor.py:161} INFO - Started process (PID=1862) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:44:36.687+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:44:36.688+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.688+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:44:36.725+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:44:36.873+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.872+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:generated_sql_broken
+[2026-02-04T13:44:36.885+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.884+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:generated_sql_broken
+[2026-02-04T13:44:36.896+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.896+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:generated_sql_broken
+[2026-02-04T13:44:36.901+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.900+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:44:36.919+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.918+0000] {dag.py:3118} INFO - Creating ORM DAG for generated_sql_broken
+[2026-02-04T13:44:36.934+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:44:36.934+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:44:36.961+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.283 seconds
+[2026-02-04T13:45:07.882+0000] {processor.py:161} INFO - Started process (PID=1872) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:07.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:45:07.885+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:07.885+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:07.916+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:07.955+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:07.955+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:45:07.987+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:07.986+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:45:08.014+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.141 seconds
+[2026-02-04T13:45:38.859+0000] {processor.py:161} INFO - Started process (PID=1882) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:38.860+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:45:38.861+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:38.861+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:38.890+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:45:38.924+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:38.924+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:45:38.956+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:45:38.956+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:45:38.982+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.130 seconds
+[2026-02-04T13:46:09.789+0000] {processor.py:161} INFO - Started process (PID=1893) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:09.791+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:46:09.794+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:09.793+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:09.833+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:09.869+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:09.868+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:46:09.898+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:09.898+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:46:09.918+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.144 seconds
+[2026-02-04T13:46:40.825+0000] {processor.py:161} INFO - Started process (PID=1910) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:40.827+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:46:40.828+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:40.828+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:40.854+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:46:40.890+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:40.889+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:46:40.920+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:46:40.920+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:46:40.956+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.140 seconds
+[2026-02-04T13:47:11.200+0000] {processor.py:161} INFO - Started process (PID=1920) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:11.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:47:11.215+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:11.211+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:11.270+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:11.325+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:11.325+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:47:11.372+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:11.372+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:47:11.410+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.251 seconds
+[2026-02-04T13:47:42.168+0000] {processor.py:161} INFO - Started process (PID=1930) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:42.169+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:47:42.171+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:42.170+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:42.201+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:47:42.243+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:42.242+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:47:42.282+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:47:42.281+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:47:42.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.175 seconds
+[2026-02-04T13:48:13.050+0000] {processor.py:161} INFO - Started process (PID=1940) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:13.051+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:48:13.052+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:13.052+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:13.078+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:13.114+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:13.114+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:48:13.144+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:13.144+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:48:13.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.127 seconds
+[2026-02-04T13:48:44.022+0000] {processor.py:161} INFO - Started process (PID=1950) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:44.024+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:48:44.025+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:44.024+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:44.058+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:48:44.118+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:44.117+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:48:44.157+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:48:44.157+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:48:44.222+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.208 seconds
+[2026-02-04T13:49:14.628+0000] {processor.py:161} INFO - Started process (PID=1960) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:14.629+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:49:14.631+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:14.630+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:14.656+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:14.693+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:14.692+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:49:14.725+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:14.724+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:49:14.751+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.131 seconds
+[2026-02-04T13:49:45.561+0000] {processor.py:161} INFO - Started process (PID=1970) to work on /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:45.562+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_sql_broken.py for tasks to queue
+[2026-02-04T13:49:45.564+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:45.563+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:45.596+0000] {processor.py:840} INFO - DAG(s) 'generated_sql_broken' retrieved from /opt/airflow/dags/generated_sql_broken.py
+[2026-02-04T13:49:45.632+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:45.632+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-02-04T13:49:45.661+0000] {logging_mixin.py:188} INFO - [2026-02-04T13:49:45.660+0000] {dag.py:3954} INFO - Setting next_dagrun for generated_sql_broken to 2026-02-04 00:00:00+00:00, run_after=2026-02-05 00:00:00+00:00
+[2026-02-04T13:49:45.686+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_sql_broken.py took 0.133 seconds

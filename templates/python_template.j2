@@ -1,0 +1,28 @@
+from airflow import DAG
+from airflow.operators.python import PythonOperator
+from datetime import datetime
+
+{% for task in tasks %}
+{{ task.code }}
+{% endfor %}
+
+with DAG(
+    dag_id="{{ dag_id }}",
+    start_date=datetime({{ start_date.year }}, {{ start_date.month }}, {{ start_date.day }}),
+    schedule_interval="{{ schedule_interval }}",
+    catchup=False,
+    tags=["py-auto"]
+) as dag:
+{% for task in tasks %}
+    {{ task.name }}_task = PythonOperator(
+        task_id="{{ task.name }}",
+        python_callable={{ task.name }}
+    )
+{% endfor %}
+
+{% if order == "sequential" %}
+{% for i in range(tasks | length - 1) %}
+    {{ tasks[i].name }}_task >> {{ tasks[i + 1].name }}_task
+{% endfor %}
+{% elif order == "parallel" %}
+{% endif %}

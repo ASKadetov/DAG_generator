@@ -1,0 +1,16 @@
+[2026-01-25T07:52:55.763+0000] {processor.py:161} INFO - Started process (PID=56) to work on /opt/airflow/dags/generated_py_etl.py
+[2026-01-25T07:52:55.765+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/generated_py_etl.py for tasks to queue
+[2026-01-25T07:52:55.771+0000] {logging_mixin.py:188} INFO - [2026-01-25T07:52:55.770+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/generated_py_etl.py
+[2026-01-25T07:52:55.840+0000] {logging_mixin.py:188} INFO - [2026-01-25T07:52:55.817+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/generated_py_etl.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/generated_py_etl.py", line 12, in <module>
+    user_module = importlib.util.module_from_spec(spec)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 810, in module_from_spec
+AttributeError: 'NoneType' object has no attribute 'loader'
+[2026-01-25T07:52:55.845+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/generated_py_etl.py
+[2026-01-25T07:52:55.898+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/generated_py_etl.py took 0.150 seconds
